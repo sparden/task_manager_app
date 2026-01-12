@@ -1,0 +1,45 @@
+name: task_manager
+description: "A Flutter task management app with BLoC pattern and offline support."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.9.0-333.2.beta
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.8
+
+  # BLoC State Management
+  flutter_bloc: ^8.1.6
+  bloc: ^8.1.4
+  equatable: ^2.0.5
+
+  # HTTP Client
+  dio: ^5.4.3+1
+
+  # Local Database for Offline Support
+  sqflite: ^2.3.3+1
+  sqflite_common_ffi: ^2.3.3
+  sqflite_common_ffi_web: ^0.4.5
+  path: ^1.9.0
+
+  # Connectivity Check
+  connectivity_plus: ^6.0.5
+
+  # Shared Preferences for Auth State
+  shared_preferences: ^2.3.2
+
+  # UUID Generation
+  uuid: ^4.5.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
